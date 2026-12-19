@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 440" fill="#0a0a0a">
+  <defs>
+    <mask id="m">
+      <rect width="500" height="440" fill="white"/>
+      <!-- 中央通路 -->
+      <rect x="196" y="218" width="108" height="222" fill="black"/>
+      <!-- 左格子窓 -->
+      <rect x="93"  y="228" width="76"  height="212" fill="black"/>
+      <!-- 右格子窓 -->
+      <rect x="331" y="228" width="76"  height="212" fill="black"/>
+    </mask>
+    <pattern id="latt" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="16" x2="16" y2="0" stroke="#0a0a0a" stroke-width="2.2"/>
+      <line x1="0" y1="0"  x2="16" y2="16" stroke="#0a0a0a" stroke-width="2.2"/>
+    </pattern>
+  </defs>
+
+  <!-- 本体（マスクでくり抜き） -->
+  <g mask="url(#m)">
+    <!-- 鬼瓦 -->
+    <polygon points="243,3 250,0 257,3 254,24 246,24"/>
+    <rect x="238" y="22" width="24" height="8" rx="2"/>
+    <!-- 大屋根 -->
+    <path d="M0,152 C26,108 66,90 112,82 L232,64 268,64 388,82 C434,90 474,108 500,152 L480,163 C454,124 418,110 376,103 L268,87 232,87 124,103 C82,110 46,124 20,163 Z"/>
+    <rect x="40"  y="163" width="420" height="8"/>
+    <rect x="40"  y="171" width="420" height="28"/>
+    <!-- 扁額 -->
+    <rect x="128" y="199" width="244" height="34"/>
+    <rect x="40"  y="199" width="92"  height="20"/>
+    <rect x="368" y="199" width="92"  height="20"/>
+    <!-- 外柱 -->
+    <rect x="18"  y="163" width="78"  height="277"/>
+    <rect x="404" y="163" width="78"  height="277"/>
+    <!-- 内柱 -->
+    <rect x="164" y="199" width="38"  height="241"/>
+    <rect x="298" y="199" width="38"  height="241"/>
+    <!-- 脇板 -->
+    <rect x="93"  y="218" width="76"  height="222"/>
+    <rect x="331" y="218" width="76"  height="222"/>
+    <!-- 地面 -->
+    <rect x="6"   y="428" width="488" height="12"/>
+  </g>
+
+  <!-- 格子ハッチング -->
+  <rect x="93"  y="228" width="76"  height="212" fill="url(#latt)" opacity="0.25"/>
+  <rect x="331" y="228" width="76"  height="212" fill="url(#latt)" opacity="0.25"/>
+
+  <!-- 提灯 -->
+  <rect x="247" y="200" width="6"   height="30"/>
+  <rect x="228" y="228" width="44"  height="9"  rx="2"/>
+  <path d="M216,237 Q200,274 208,308 L217,326 Q231,342 250,343 Q269,342 283,326 L292,308 Q300,274 284,237 Z"/>
+  <rect x="206" y="258" width="88"  height="5"  rx="1"/>
+  <rect x="204" y="278" width="92"  height="5"  rx="1"/>
+  <rect x="206" y="298" width="88"  height="5"  rx="1"/>
+  <rect x="210" y="318" width="80"  height="5"  rx="1"/>
+  <rect x="228" y="343" width="44"  height="9"  rx="2"/>
+  <rect x="247" y="352" width="6"   height="14"/>
+  <polygon points="236,366 264,366 260,376 240,376"/>
+  <rect x="238" y="376" width="4"   height="22"/>
+  <rect x="246" y="376" width="4"   height="22"/>
+  <rect x="254" y="376" width="4"   height="22"/>
+  <rect x="262" y="376" width="4"   height="22"/>
+  <ellipse cx="240" cy="399" rx="4" ry="6"/>
+  <ellipse cx="248" cy="399" rx="4" ry="6"/>
+  <ellipse cx="256" cy="399" rx="4" ry="6"/>
+  <ellipse cx="264" cy="399" rx="4" ry="6"/>
+
+  <!-- 提灯に縦書き「雷門」（白文字） -->
+  <text x="250" y="278" text-anchor="middle"
+    font-family="'Hiragino Mincho ProN','Yu Mincho','MS Mincho',serif"
+    font-weight="700" font-size="34" fill="#ffffff">雷</text>
+  <text x="250" y="318" text-anchor="middle"
+    font-family="'Hiragino Mincho ProN','Yu Mincho','MS Mincho',serif"
+    font-weight="700" font-size="34" fill="#ffffff">門</text>
+</svg>
